@@ -1,0 +1,6 @@
+{
+  "name": "TechNova Solutions - IT Agency & Admin Portal",
+  "description": "A production-grade PHP & MySQL Web Application and Admin Management Portal for TechNova Solutions Digital Agency, featuring full CRUD, Cloudinary integration, and Assessment Plan A compliance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
